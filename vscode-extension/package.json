@@ -82,7 +82,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^20.0.0",
     "@types/vscode": "^1.85.0",
-    "@vscode/vsce": "^3.9.1",
+    "@vscode/vsce": "^3.9.2",
     "jest": "^30.0.0",
     "ts-jest": "^29.0.0",
     "ts-node": "^10.9.0",
